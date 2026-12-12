@@ -334,3 +334,13 @@ Bug reports, suggestions, and contributions are welcome. Please include the pwwd
 pwwd is licensed under the [MIT License](LICENSE).
 
 Copyright (c) 2026 Merlin Erdogmus.
+
+## Dokumentationsabgleich (12.12.2026)
+
+**Repository-Zweck:** Projekt 19 · PWWD — Schlanker, kryptografisch sicherer Passwortgenerator für Windows und PowerShell auf Basis von .NET 10.
+
+**Erfasste Sprachen:** PowerShell, C#. Der Dateibaum enthält 8 Dateien. Dies ist eine Bestandsaufnahme, kein Build- oder Laufzeitnachweis.
+
+**Plattformen:** Die oben dokumentierten Ziele und Einschränkungen bleiben maßgeblich; keine pauschale Flutter-Migration oder zusätzliche Plattformfreigabe.
+
+**Website/Hosting:** Keine Homepage in den Repository-Metadaten eingetragen; bestehende Hosting-Angaben oben bleiben maßgeblich.
